@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-ink-900;
+  }
+}
+
+@layer components {
+  .post-content h1 {
+    @apply text-3xl font-bold text-ink-950 mt-8 mb-4;
+  }
+
+  .post-content h2 {
+    @apply text-2xl font-semibold text-ink-950 mt-8 mb-3;
+  }
+
+  .post-content h3 {
+    @apply text-xl font-semibold text-ink-900 mt-6 mb-2;
+  }
+
+  .post-content p {
+    @apply text-ink-800 leading-relaxed mb-4;
+  }
+
+  .post-content ul,
+  .post-content ol {
+    @apply mb-4 pl-6 text-ink-800;
+  }
+
+  .post-content li {
+    @apply mb-2 leading-relaxed;
+  }
+
+  .post-content strong {
+    @apply font-semibold text-ink-950;
+  }
+
+  .post-content em {
+    @apply italic;
+  }
+
+  .post-content a {
+    @apply text-accent-600 underline hover:text-accent-700 transition-colors;
+  }
+
+  .post-content blockquote {
+    @apply border-l-4 border-accent-300 pl-4 italic text-ink-600 my-4;
+  }
+
+  .post-content hr {
+    @apply border-ink-200 my-8;
+  }
+}
